@@ -21,5 +21,6 @@ Idées d'évolutions :
   * Faciliter la création de vues sur les signalements de projets (dans l'objectif de les publier via des services WMS et WFS en consultation)
 * Modèle de données d'un type de signalement
   * Autoriser la modification d'un modèle de données de type de signalement si aucun signalement en cours
-  * Intégrer de nouveaux types de champs
+  * Créer un type de signalements à partir d'un jeu de données (un fichier GeoJSOn par exemple)
+  * Intégrer de nouveaux types de champs (qui pourraient intégrer des contrôles de syntaxe ou l'exploitation d'API externes)
 * Autoriser les relations entre signalements de différents types
